@@ -1,5 +1,17 @@
 node_modules/
 .env
 *.json
+#backend/.env
+#backend/node_modules/
+
+# Backend secrets
 backend/.env
+backend/*.json
 backend/node_modules/
+
+# Frontend
+frontend/node_modules/
+frontend/build/
+
+# System
+.DS_Store
